@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vừa Chi Gì? Ghi Ngay</title>
+<meta name="description" content="Gõ một dòng, xong một khoản. Viết như nhắn tin, app tự hiểu số tiền và danh mục.">
+<link rel="icon" href="logo.svg">
+<link rel="apple-touch-icon" href="logo.svg">
+<style>
+@font-face{font-family:'Be Vietnam Pro';src:url(fonts/BeVietnamPro-Regular.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Be Vietnam Pro';src:url(fonts/BeVietnamPro-Medium.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Be Vietnam Pro';src:url(fonts/BeVietnamPro-SemiBold.woff2) format('woff2');font-weight:600;font-display:swap}
+@font-face{font-family:'Be Vietnam Pro';src:url(fonts/BeVietnamPro-Bold.woff2) format('woff2');font-weight:700;font-display:swap}
+:root{--link:#0B5468;--amountColor:#10222B;--saveBg:#0B5468;--saveFg:#FFFFFF;--limitBg:#8A3516;--limitSoft:#F9DFD3;--limitLine:#B0603F}
+body{margin:0}
+a{color:var(--link)}a:hover{opacity:.8}
+:focus-visible{outline:3px solid #F6C445;outline-offset:3px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+summary{cursor:pointer;list-style-position:outside;margin-left:24px}
+@media (max-width:760px){.lp-nav{display:none !important}}
+</style>
+</head>
+<body>
+<div style="background: #FFFFFF; color: #10222B; font-family: 'Be Vietnam Pro', system-ui, sans-serif; font-variant-numeric: tabular-nums">
+
+<div style="background: #0B5468; color: #FFFFFF">
+<header style="max-width: 1200px; margin: 0 auto; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; gap: 24px">
+<div style="display: flex; align-items: center; gap: 12px; min-height: 44px; color: #FFFFFF; text-decoration: none">
+<svg aria-hidden="true" viewBox="196 116 676 798" width="36" height="42" style="flex: none"><path d="M196 184H716A72 72 0 0 1 788 256V842A72 72 0 0 1 716 914H196Z" fill="#073B4A"></path><rect x="778" y="268" width="94" height="108" fill="#073B4A"></rect><path d="M196 156H716A72 72 0 0 1 788 228V814A72 72 0 0 1 716 886H196Z" fill="#A9CBD5"></path><path d="M196 116H716A72 72 0 0 1 788 188V774A72 72 0 0 1 716 846H196Z" fill="#FFFFFF"></path><circle cx="472" cy="588" r="132" fill="none" stroke="#0B5468" stroke-width="100"></circle><rect x="554" y="200" width="100" height="570" fill="#0B5468"></rect><rect x="466" y="268" width="406" height="80" fill="#F6C445"></rect></svg>
+<span style="font-size: 22px; line-height: 1.2; font-weight: 700; letter-spacing: -0.5px; white-space: nowrap">Vừa Chi Gì?</span>
+</div>
+<div style="display: flex; align-items: center; gap: 32px; font-size: 16px">
+<nav class="lp-nav" aria-label="Trong trang" style="display: flex; gap: 32px">
+<a href="#cach-ghi" style="color: #FFFFFF; text-decoration: none; padding: 10px 0">Cách ghi</a>
+<a href="#han-muc" style="color: #FFFFFF; text-decoration: none; padding: 10px 0">Hạn mức</a>
+<a href="#hoi-dap" style="color: #FFFFFF; text-decoration: none; padding: 10px 0">Hỏi đáp</a>
+</nav>
+<a href="#tai-app" style="display: flex; align-items: center; height: 44px; padding: 0 20px; border-radius: 22px; background: #FFFFFF; color: #0B5468; font-weight: 600; text-decoration: none; white-space: nowrap">Tải app</a>
+</div>
+</header>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(40px, 6vw, 88px) 24px clamp(72px, 8vw, 120px); display: flex; flex-wrap: wrap; align-items: center; gap: 56px 72px">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start">
+<h1 style="margin: 0; font-size: clamp(40px, 4.8vw, 68px); line-height: 1.16; font-weight: 700; letter-spacing: -0.03em">Gõ một dòng,<br>xong một khoản</h1>
+<p style="margin: 24px 0 0; max-width: 460px; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.55; color: #CFE3E9">Vừa Chi Gì? cho người ngại ghi chép. Viết như nhắn tin, app tự hiểu số tiền và danh mục.</p>
+<a href="#tai-app" style="display: flex; align-items: center; height: 60px; margin-top: 36px; padding: 0 32px; border-radius: 30px; background: #F6C445; color: #10222B; font-size: 18px; font-weight: 600; text-decoration: none">Tải trên App Store</a>
+<p style="margin: 18px 0 0; font-size: 15px; line-height: 1.5; color: #CFE3E9">Miễn phí cho iPhone chạy iOS 17 trở lên</p>
+</div>
+
+<div style="flex: 1 1 460px; min-width: 0">
+<div style="position: relative; margin-right: 24px; background: #FFFFFF; color: #10222B; border-radius: 0 32px 32px 0; box-shadow: 0 16px 0 #A9CBD5, 0 28px 0 #073B4A; padding: clamp(24px, 2.6vw, 36px)">
+<div aria-live="polite" style="position: absolute; top: 26px; right: -24px; height: 48px; padding: 0 20px; background: #F6C445; color: #10222B; box-shadow: 0 10px 0 rgba(7, 59, 74, 0.28); display: flex; align-items: center; font-size: 17px; font-weight: 700"><span data-v="leftText">Còn 120.000đ</span></div>
+<label for="try" style="display: flex; align-items: center; height: 48px; font-size: 16px; color: #55666E">Thử gõ ở đây</label>
+<input id="try" type="text" autocomplete="off" value="cà phê 35k" placeholder="trà sữa 45k" style="width: 100%; box-sizing: border-box; margin-top: 12px; padding: 6px 0 10px; border: 0; border-bottom: 3px solid #0B5468; border-radius: 0; background: transparent; color: #10222B; font-family: inherit; font-size: clamp(24px, 2.4vw, 32px); font-weight: 600">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0 22px">
+<div aria-live="polite" style="min-width: 0"><div style="font-size: clamp(30px, 3vw, 40px); line-height: 1.2; font-weight: 700; letter-spacing: -0.03em; color: var(--amountColor)"><span data-v="amount">35.000đ</span></div><div style="font-size: 15px; line-height: 1.5; color: #55666E"><span data-v="hint">Ăn uống</span></div></div>
+<button type="button" id="save" style="height: 52px; padding: 0 26px; border: 0; border-radius: 26px; background: var(--saveBg); color: var(--saveFg); font-family: inherit; font-size: 17px; font-weight: 600; cursor: pointer">Ghi vào sổ</button>
+</div>
+<div id="rows" style="border-top: 1px solid #C9D9DE">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 52px; border-bottom: 1px solid #C9D9DE; font-size: 17px"><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap"><span style="font-weight: 500">Đổ xăng</span> <span style="font-size: 14px; color: #55666E">Đi lại</span></span><span style="font-weight: 600; white-space: nowrap; color: #10222B">80.000đ</span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 52px; border-bottom: 1px solid #C9D9DE; font-size: 17px"><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap"><span style="font-weight: 500">Phở bò</span> <span style="font-size: 14px; color: #55666E">Ăn uống</span></span><span style="font-weight: 600; white-space: nowrap; color: #10222B">50.000đ</span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 52px; border-bottom: 1px solid #C9D9DE; font-size: 17px"><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap"><span style="font-weight: 500"></span> <span style="font-size: 14px; color: #55666E"></span></span><span style="font-weight: 600; white-space: nowrap; color: #10222B"></span></div>
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 52px; border-bottom: 1px solid #C9D9DE; font-size: 17px"><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap"><span style="font-weight: 500"></span> <span style="font-size: 14px; color: #55666E"></span></span><span style="font-weight: 600; white-space: nowrap; color: #10222B"></span></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+
+<section id="cach-ghi" style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) 24px; display: flex; flex-wrap: wrap; gap: 48px 72px">
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.2; font-weight: 700; letter-spacing: -0.025em">Bạn viết kiểu nào, app hiểu kiểu đó</h2>
+<p style="margin: 20px 0 0; max-width: 420px; font-size: 18px; line-height: 1.6; color: #44565E">Không cần chọn ngày, chọn ví hay bấm qua ba màn hình. Gõ có dấu hay không dấu đều được.</p>
+</div>
+<ul style="flex: 1.4 1 480px; min-width: 0; list-style: none; margin: 0; padding: 0; border-top: 2px solid #0B5468">
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid #DCE5E8"><span style="font-size: clamp(20px, 2vw, 26px); font-weight: 500">tiền nhà 3tr5</span><span style="font-size: 17px; color: #44565E"><b style="color: #0B5468">3.500.000đ</b>, Hóa đơn</span></li>
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid #DCE5E8"><span style="font-size: clamp(20px, 2vw, 26px); font-weight: 500">sửa xe 2 củ rưỡi</span><span style="font-size: 17px; color: #44565E"><b style="color: #0B5468">2.500.000đ</b>, Đi lại</span></li>
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid #DCE5E8"><span style="font-size: clamp(20px, 2vw, 26px); font-weight: 500">do xang 80k</span><span style="font-size: 17px; color: #44565E"><b style="color: #0B5468">80.000đ</b>, Đi lại</span></li>
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid #DCE5E8"><span style="font-size: clamp(20px, 2vw, 26px); font-weight: 500">+500k bán đồ cũ</span><span style="font-size: 17px; color: #44565E"><b style="color: #256B40">+500.000đ</b>, Khoản thu</span></li>
+<li style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; padding: 20px 0; border-bottom: 1px solid #DCE5E8"><span style="font-size: clamp(20px, 2vw, 26px); font-weight: 500">cà phê 35</span><span style="font-size: 17px; color: #44565E"><b style="color: #0B5468">35.000đ</b>, hỏi lại trước khi lưu</span></li>
+</ul>
+</section>
+
+<section id="han-muc" style="background: #E6EFF1">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) 24px; display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 56px 72px">
+<div style="flex: 1 1 460px; min-width: 0">
+<div style="background: var(--limitBg); color: #FFFFFF; border-radius: 0 32px 32px 0; box-shadow: 0 16px 0 #A9CBD5, 0 28px 0 #073B4A; padding: clamp(24px, 2.6vw, 36px)">
+<div style="font-size: 16px; color: var(--limitSoft)"><span data-v="limitLabel">Vượt mức hôm nay</span></div>
+<div style="font-size: clamp(40px, 4.4vw, 60px); line-height: 1.2; font-weight: 700; letter-spacing: -0.03em"><span data-v="limitLeft">45.000đ</span></div>
+<label for="spent" style="display: flex; justify-content: space-between; gap: 16px; margin-top: 24px; font-size: 16px"><span>Kéo để đổi số tiền đã tiêu hôm nay</span><b><span data-v="spentText">295.000đ</span></b></label>
+<input id="spent" type="range" min="0" max="500000" step="5000" value="295000" style="width: 100%; height: 44px; margin: 0; accent-color: #F6C445">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; margin-top: 12px; padding-top: 20px; border-top: 1px solid var(--limitLine)"><span style="font-size: 16px">Từ mai, mỗi ngày được chi</span><b style="font-size: 26px; color: #F6C445"><span data-v="tomorrow">242.500đ</span></b></div>
+</div>
+</div>
+<div style="flex: 1 1 400px; min-width: 0">
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.2; font-weight: 700; letter-spacing: -0.025em">Hôm nay lỡ tay, mai app tự chia lại</h2>
+<p style="margin: 20px 0 0; max-width: 460px; font-size: 18px; line-height: 1.6; color: #44565E">Bạn chỉ đặt một con số cho cả tháng. Mỗi ngày, app chia phần còn lại cho số ngày còn lại, nên bạn luôn biết hôm nay được tiêu bao nhiêu.</p>
+<p style="margin: 20px 0 0; max-width: 460px; font-size: 15px; line-height: 1.6; color: #55666E">Ví dụ: hạn mức 6.000.000đ, còn 7 ngày, trước hôm nay đã chi 4.250.000đ.</p>
+</div>
+</div>
+</section>
+
+<section style="background: #0C1519; color: #EAF1F3">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 72px">
+<div style="flex: 1 1 380px; min-width: 0">
+<h2 style="margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.2; font-weight: 700; letter-spacing: -0.025em">Cuối tháng khỏi hỏi tiền đi đâu</h2>
+<p style="margin: 20px 0 0; max-width: 420px; font-size: 18px; line-height: 1.6; color: #A9BAC1">Xem ngày nào tiêu nhiều nhất, khoản nào tốn nhất, và so với cùng kỳ tháng trước. Giao diện tối có sẵn cho người hay xem sổ buổi đêm.</p>
+</div>
+<div style="flex: 1.3 1 480px; min-width: 0">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px"><span style="font-size: clamp(34px, 3.6vw, 48px); line-height: 1.2; font-weight: 700; letter-spacing: -0.03em">4.415.000đ</span><span style="font-size: 16px; color: #6FCB8F">Ít hơn 415.000đ so với cùng kỳ</span></div>
+<div role="img" aria-label="Biểu đồ minh họa chi tiêu từng ngày trong tháng 12" style="display: flex; align-items: flex-end; gap: clamp(2px, 0.4vw, 6px); height: 160px; margin-top: 28px; border-bottom: 1px solid #2F444C">
+<div style="flex: 1; height: 45px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 35px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 78px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 67px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 22px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 56px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 65px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 33px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 89px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 48px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 115px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 32px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 41px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 26px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 156px; background: #F6C445; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 52px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 35px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 97px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 39px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 59px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 69px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 82px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 100px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 137px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 61px; background: #3F9DB5; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 3px; background: #24363D; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 3px; background: #24363D; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 3px; background: #24363D; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 3px; background: #24363D; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 3px; background: #24363D; border-radius: 0 3px 0 0"></div>
+<div style="flex: 1; height: 3px; background: #24363D; border-radius: 0 3px 0 0"></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 0 40px; margin-top: 20px">
+<div style="padding: 12px 0"><div style="display: flex; justify-content: space-between; font-size: 16px"><span>Ăn uống</span><b>1.860.000đ</b></div><div aria-hidden="true" style="height: 8px; margin-top: 8px; background: #1D2D34"><div style="width: 100%; height: 8px; background: #E0648C"></div></div></div>
+<div style="padding: 12px 0"><div style="display: flex; justify-content: space-between; font-size: 16px"><span>Mua sắm</span><b>920.000đ</b></div><div aria-hidden="true" style="height: 8px; margin-top: 8px; background: #1D2D34"><div style="width: 49%; height: 8px; background: #E08655"></div></div></div>
+<div style="padding: 12px 0"><div style="display: flex; justify-content: space-between; font-size: 16px"><span>Hóa đơn</span><b>645.000đ</b></div><div aria-hidden="true" style="height: 8px; margin-top: 8px; background: #1D2D34"><div style="width: 35%; height: 8px; background: #55B57A"></div></div></div>
+<div style="padding: 12px 0"><div style="display: flex; justify-content: space-between; font-size: 16px"><span>Đi lại</span><b>610.000đ</b></div><div aria-hidden="true" style="height: 8px; margin-top: 8px; background: #1D2D34"><div style="width: 33%; height: 8px; background: #5C9BE0"></div></div></div>
+</div>
+<p style="margin: 12px 0 0; font-size: 14px; color: #9FB1B8">Số liệu minh họa</p>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) 24px 0">
+<h2 style="margin: 0; max-width: 900px; font-size: clamp(34px, 4.6vw, 64px); line-height: 1.18; font-weight: 700; letter-spacing: -0.03em">Sổ nằm trong iPhone của bạn, không cần tài khoản</h2>
+<p style="margin: 24px 0 0; max-width: 620px; font-size: 18px; line-height: 1.6; color: #44565E">Mở app là ghi được ngay. <a href="chinh-sach.html" style="font-weight: 600">Đọc chính sách quyền riêng tư</a></p>
+</section>
+
+<section id="hoi-dap" style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 8vw, 120px) 24px; display: flex; flex-wrap: wrap; gap: 32px 72px">
+<h2 style="flex: 1 1 300px; margin: 0; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.2; font-weight: 700; letter-spacing: -0.025em">Hỏi đáp</h2>
+<div style="flex: 2 1 480px; min-width: 0; border-top: 2px solid #0B5468">
+<details open style="border-bottom: 1px solid #DCE5E8"><summary style="padding: 20px 0; font-size: 19px; line-height: 1.45; font-weight: 600">App ghi nhầm danh mục thì sao?</summary><p style="margin: 0; padding: 0 0 22px 24px; max-width: 644px; font-size: 17px; line-height: 1.6; color: #44565E">Chạm vào khoản đó để sửa. App sẽ nhớ, nên lần sau gõ cùng tên thì vào đúng danh mục.</p></details>
+<details style="border-bottom: 1px solid #DCE5E8"><summary style="padding: 20px 0; font-size: 19px; line-height: 1.45; font-weight: 600">Tôi hay quên ghi, app có nhắc không?</summary><p style="margin: 0; padding: 0 0 22px 24px; max-width: 644px; font-size: 17px; line-height: 1.6; color: #44565E">Có. Bạn bật lời nhắc lúc 21:00, và app chỉ nhắc vào ngày chưa ghi khoản nào.</p></details>
+<details style="border-bottom: 1px solid #DCE5E8"><summary style="padding: 20px 0; font-size: 19px; line-height: 1.45; font-weight: 600">Xóa app thì sổ có mất không?</summary><p style="margin: 0; padding: 0 0 22px 24px; max-width: 644px; font-size: 17px; line-height: 1.6; color: #44565E">Có. Sổ lưu trong app trên iPhone, nên xóa app là xóa luôn sổ.</p></details>
+<details style="border-bottom: 1px solid #DCE5E8"><summary style="padding: 20px 0; font-size: 19px; line-height: 1.45; font-weight: 600">Có bản cho Android không?</summary><p style="margin: 0; padding: 0 0 22px 24px; max-width: 644px; font-size: 17px; line-height: 1.6; color: #44565E">Chưa. Hiện app chỉ có cho iPhone chạy iOS 17 trở lên.</p></details>
+</div>
+</section>
+
+<section id="tai-app" style="background: #0B5468; color: #FFFFFF">
+<div style="max-width: 1200px; margin: 0 auto; padding: clamp(72px, 8vw, 112px) 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 80px">
+<svg role="img" aria-label="Logo app: chữ đ trong trang sổ" viewBox="196 116 676 798" width="203" height="240" style="flex: none"><path d="M196 184H716A72 72 0 0 1 788 256V842A72 72 0 0 1 716 914H196Z" fill="#073B4A"></path><rect x="778" y="268" width="94" height="108" fill="#073B4A"></rect><path d="M196 156H716A72 72 0 0 1 788 228V814A72 72 0 0 1 716 886H196Z" fill="#A9CBD5"></path><path d="M196 116H716A72 72 0 0 1 788 188V774A72 72 0 0 1 716 846H196Z" fill="#FFFFFF"></path><circle cx="472" cy="588" r="132" fill="none" stroke="#0B5468" stroke-width="100"></circle><rect x="554" y="200" width="100" height="570" fill="#0B5468"></rect><rect x="466" y="268" width="406" height="80" fill="#F6C445"></rect></svg>
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start">
+<h2 style="margin: 0; font-size: clamp(34px, 4.2vw, 56px); line-height: 1.2; font-weight: 700; letter-spacing: -0.03em">Ly cà phê tới,<br>ghi bằng một dòng</h2>
+<a href="#tai-app" style="display: flex; align-items: center; height: 60px; margin-top: 32px; padding: 0 32px; border-radius: 30px; background: #F6C445; color: #10222B; font-size: 18px; font-weight: 600; text-decoration: none">Tải trên App Store</a>
+</div>
+</div>
+</section>
+
+<footer style="background: #073B4A; color: #CFE3E9">
+<div style="max-width: 1200px; margin: 0 auto; padding: 36px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 40px; font-size: 15px">
+<div style="display: flex; align-items: center; gap: 12px; min-height: 44px; color: #FFFFFF; text-decoration: none">
+<svg aria-hidden="true" viewBox="196 116 676 798" width="36" height="42" style="flex: none"><path d="M196 184H716A72 72 0 0 1 788 256V842A72 72 0 0 1 716 914H196Z" fill="#073B4A"></path><rect x="778" y="268" width="94" height="108" fill="#073B4A"></rect><path d="M196 156H716A72 72 0 0 1 788 228V814A72 72 0 0 1 716 886H196Z" fill="#A9CBD5"></path><path d="M196 116H716A72 72 0 0 1 788 188V774A72 72 0 0 1 716 846H196Z" fill="#FFFFFF"></path><circle cx="472" cy="588" r="132" fill="none" stroke="#0B5468" stroke-width="100"></circle><rect x="554" y="200" width="100" height="570" fill="#0B5468"></rect><rect x="466" y="268" width="406" height="80" fill="#F6C445"></rect></svg>
+<span style="font-size: 22px; line-height: 1.2; font-weight: 700; letter-spacing: -0.5px; white-space: nowrap">Vừa Chi Gì?</span>
+</div>
+<nav aria-label="Cuối trang" style="display: flex; flex-wrap: wrap; gap: 4px 28px"><a href="chinh-sach.html" style="color: #FFFFFF; padding: 11px 0">Chính sách quyền riêng tư</a><a href="#hoi-dap" style="color: #FFFFFF; padding: 11px 0">Hỏi đáp</a><a href="mailto:dinhduytoan2207@gmail.com" style="color: #FFFFFF; padding: 11px 0">dinhduytoan2207@gmail.com</a></nav>
+<span>© 2026 Dinh Duy Toan</span>
+</div>
+</footer>
+</div>
+<script>
+class Demo {
+constructor() {
+this.state = { text: 'cà phê 35k', spent: 295000, saved: false, entries: [
+{ name: 'Đổ xăng', cat: 'Đi lại', value: 80000 },
+{ name: 'Phở bò', cat: 'Ăn uống', value: 50000 }
+] };
+}
+fmt(n) { return String(Math.abs(n)).replace(/\B(?=(\d{3})+(?!\d))/g, '.') + 'đ'; }
+read(text) {
+const t = text.normalize('NFC').toLowerCase();
+const num = (s, group) => (group && /[.,]\d{3}$/.test(s)) ? Number(s.replace(/[.,]/g, '')) : parseFloat(s.replace(',', '.'));
+const plus = t.trim().startsWith('+');
+let m = t.match(/(\d+(?:[.,]\d+)?)\s*(?:triệu|trieu|tr|củ(?!\s*(?:khoai|cải|hành|tỏi)))(?!\p{L})\s*(?:(\d{1,3})\s*k?(?![\d\p{L}])|(rưỡi|ruoi))?/u);
+let v = 0;
+let sure = true;
+if (m) {
+v = num(m[1], false) * 1e6;
+if (m[2]) v += Number(m[2]) * Math.pow(10, 6 - m[2].length);
+if (m[3]) v += 5e5;
+} else if ((m = t.match(/(\d+(?:[.,]\d+)?)\s*(?:k|nghìn|ngàn|nghin|ngan)(?!\p{L})/u))) {
+v = num(m[1], true) * 1000;
+} else if ((m = t.match(/\d+(?:[.,]\d{3})*(?=\D*$)/))) {
+v = Number(m[0].replace(/[.,]/g, ''));
+if (v < 1000) { v *= 1000; sure = false; }
+}
+const name = m ? (t.slice(0, m.index) + ' ' + t.slice(m.index + m[0].length)).replace(/^[\s+]+|\s+$/g, '').replace(/\s+/g, ' ') : t.trim();
+return { v: Math.min(Math.round(v), 999999999), sure, plus, name };
+}
+guess(name) {
+const w = ' ' + name.replace(/[^\p{L}\p{N}]+/gu, ' ') + ' ';
+const has = (s) => s.split('|').some((k) => w.includes(' ' + k + ' '));
+if (has('lương|thưởng|luong')) return 'Khoản thu';
+if (has('xăng|xang|grab|taxi|gửi xe|gui xe|sửa xe|vé xe|xe ôm')) return 'Đi lại';
+if (has('điện|nước|tiền nhà|tien nha|tiền trọ|wifi|internet')) return 'Hóa đơn';
+if (has('áo|quần|giày|shopee|quà|điện thoại')) return 'Mua sắm';
+if (has('phim|game|karaoke|du lịch')) return 'Giải trí';
+if (has('cà phê|ca phe|cafe|trà|trà sữa|tra sua|phở|pho|cơm|com|bún|bun|bánh|bánh mì|banh mi|ăn|bia|lẩu|nhậu|kem')) return 'Ăn uống';
+return 'Khác';
+}
+renderVals() {
+const { text, spent, entries, saved } = this.state;
+const p = this.read(text);
+const empty = p.v <= 0;
+const income = p.plus || this.guess(p.name) === 'Khoản thu';
+const cat = income ? 'Khoản thu' : this.guess(p.name);
+const title = (s) => s ? s.charAt(0).toUpperCase() + s.slice(1) : cat;
+const total = entries.filter((e) => !e.income).reduce((a, e) => a + e.value, 0);
+const left = 250000 - total;
+let hint = cat;
+if (!p.sure) hint = cat + '. Đúng số này thì bấm ghi.';
+if (empty) hint = saved ? 'Đã ghi. Gõ tiếp khoản khác nhé.' : text.trim() ? 'Thêm số tiền, ví dụ 35k' : 'Gõ tên khoản và số tiền';
+const save = () => {
+if (empty) return;
+this.set({ text: '', saved: true, entries: [{ name: title(p.name), cat, value: p.v, income }].concat(entries) });
+};
+const rows = entries.slice(0, 4).map((e) => ({ name: e.name, cat: e.cat, amount: (e.income ? '+' : '') + this.fmt(e.value), color: e.income ? '#256B40' : '#10222B' }));
+while (rows.length < 4) rows.push({ name: '', cat: '', amount: '', color: '#10222B' });
+const day = 250000 - spent;
+const over = day < 0;
+return {
+text, empty, rows, spent, hint, save,
+amount: empty ? '0đ' : (income ? '+' : '') + this.fmt(p.v),
+amountColor: empty ? '#7A8A91' : income ? '#256B40' : '#10222B',
+saveBg: empty ? '#E1E8EA' : '#0B5468',
+saveFg: empty ? '#55666E' : '#FFFFFF',
+leftText: (left >= 0 ? 'Còn ' : 'Vượt ') + this.fmt(left),
+type: (e) => this.set({ text: e.target.value, saved: false }),
+key: (e) => { if (e.key === 'Enter') save(); },
+slide: (e) => this.set({ spent: Number(e.target.value) }),
+spentText: this.fmt(spent),
+limitLabel: over ? 'Vượt mức hôm nay' : 'Còn cho hôm nay',
+limitLeft: this.fmt(day),
+limitBg: over ? '#8A3516' : '#0B5468',
+limitSoft: over ? '#F9DFD3' : '#CFE3E9',
+limitLine: over ? '#B0603F' : '#2C7185',
+tomorrow: this.fmt(Math.floor((1750000 - spent) / 6 / 500) * 500)
+};
+}
+}
+const demo = new Demo();
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let view;
+function draw() {
+view = demo.renderVals();
+document.querySelectorAll('[data-v]').forEach((el) => { const v = view[el.dataset.v]; if (el.textContent !== v) el.textContent = v; });
+for (const k of ["amountColor", "saveBg", "saveFg", "limitBg", "limitSoft", "limitLine"]) document.documentElement.style.setProperty('--' + k, view[k]);
+$('rows').innerHTML = view.rows.map((r) => `<div style="display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 52px; border-bottom: 1px solid #C9D9DE; font-size: 17px"><span style="min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap"><span style="font-weight: 500">${esc(r.name)}</span> <span style="font-size: 14px; color: #55666E">${esc(r.cat)}</span></span><span style="font-weight: 600; white-space: nowrap; color: ${esc(r.color)}">${esc(r.amount)}</span></div>`).join('');
+$('save').disabled = view.empty;
+if ($('try').value !== view.text) $('try').value = view.text;
+}
+demo.set = (next) => { Object.assign(demo.state, next); draw(); };
+$('try').addEventListener('input', (e) => view.type(e));
+$('try').addEventListener('keydown', (e) => view.key(e));
+$('save').addEventListener('click', () => { view.save(); $('try').focus(); });
+$('spent').addEventListener('input', (e) => view.slide(e));
+draw();
+</script>
+</body>
+</html>
